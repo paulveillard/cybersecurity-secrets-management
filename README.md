@@ -96,6 +96,8 @@ To qualify for the Secrets Management category, a product must:
 
 ### Onboardbase
 
+### [SecretPigeon](https://www.secretpigeon.com)
+
 ### SpectralOps
 
 
